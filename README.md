@@ -1,10 +1,3 @@
-# Feishu Self-Heal Demo
-
-## Overview
-
-The **Feishu Self-Heal Demo** project simulates a self-healing IT operations department using automation and artificial intelligence. The system monitors assets, creates maintenance tickets, and generates procurement suggestions, all while attempting self-healing before escalation.
-
-## Project Structure
 # Feishu Self-Heal Demo（中文版）
 
 ## 概述
@@ -54,6 +47,21 @@ feishu-self-heal-demo/
    python main.py
    ```
 
+## 环境变量说明
+
+请复制 `.env.example` 为 `.env` 并填写下列变量：
+
+- `FEISHU_API_URL`: 飞书开放平台基础 URL（通常为 `https://open.feishu.cn/open-apis`）。
+- `FEISHU_APP_ID`: 在飞书开放平台创建应用后获得的 App ID。
+- `FEISHU_APP_SECRET`: 对应的 App Secret（**请妥善保管，不要提交到代码仓库**）。
+- `FEISHU_BITABLE_APP_TOKEN`: 在 Bitable 应用设置中获取的 app token，用于访问多维表格 API。
+- `TABLE_ASSETS_ID`, `TABLE_INVENTORY_ID`, `TABLE_TICKETS_ID`, `TABLE_PURCHASE_ID`: 对应的表格 ID（用于读写各业务表）。
+- `DATABASE_URL`（可选）：如果使用数据库持久化，请填写连接字符串（如 `sqlite:///./data.db`）。
+- `LOG_LEVEL`、`LOG_FILE_PATH`: 日志级别与日志文件路径（默认保存在 `./logs/system.log`）。
+- `DEFAULT_CHECK_INTERVAL`: 轮询或检查的默认间隔（秒）。
+
+提示：将敏感凭证通过 CI/Secret 管理或环境变量注入到运行环境，避免把真实密钥写入仓库。
+
 ## 使用说明
 
 - 系统会自动监控资产并在检测到异常时尝试自愈或上报。
@@ -73,3 +81,5 @@ feishu-self-heal-demo/
 ## 许可证
 
 本项目采用 MIT 许可证。详情请参阅 LICENSE 文件。
+
+
