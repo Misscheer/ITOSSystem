@@ -1,0 +1,2 @@
+ticket_id,asset_id,issue,priority,status,created_time,assigned_to
+TKT-0001,asset-002,Disk error,High,Open,2026-04-15T10:05:00Z,tech-01

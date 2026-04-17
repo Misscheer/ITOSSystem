@@ -1,0 +1,300 @@
+2026-04-17 00:27:45.914 | INFO     | __main__:main:12 - 🚀 IT运维自愈虚拟组织系统启动
+2026-04-17 00:27:45.914 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 00:27:45.914 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 00:27:47.249 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 00:27:47.249 | ERROR    | __main__:main:26 - 本轮执行异常：unsupported operand type(s) for /: 'str' and 'int'
+2026-04-17 00:36:58.150 | INFO     | __main__:main:12 - 🚀 IT运维自愈虚拟组织系统启动
+2026-04-17 00:36:58.150 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 00:36:58.150 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 00:36:59.643 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 00:36:59.644 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 00:36:59.842 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 00:41:59.853 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 00:41:59.865 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 00:42:00.794 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 00:42:00.794 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 00:42:00.937 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 00:47:00.942 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 00:47:00.946 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 00:47:02.166 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 00:47:02.167 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 00:47:02.386 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 00:52:02.484 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 00:52:02.518 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 00:52:03.694 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 00:52:03.694 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 00:52:03.817 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 00:57:03.828 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 00:57:03.833 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 00:57:05.147 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 00:57:05.148 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 00:57:05.294 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:02:05.306 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:02:05.310 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:02:06.930 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 01:02:06.931 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:02:07.059 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:07:07.071 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:07:07.076 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:07:08.484 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 01:07:08.484 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:07:08.602 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:12:08.612 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:12:08.618 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:12:09.594 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 01:12:09.595 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:12:09.716 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:17:09.679 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:17:09.686 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:17:10.902 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 01:17:10.903 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:17:11.145 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:22:11.155 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:22:11.159 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:22:12.236 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 01:22:12.236 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:22:12.364 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:27:12.373 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:27:12.378 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:27:13.742 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 01:27:13.742 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:27:13.859 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:32:13.865 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:32:13.872 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:32:14.686 | INFO     | agents.monitor:run:67 - 共读取到 12 条资产记录
+2026-04-17 01:32:14.687 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:32:14.827 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:37:14.837 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:37:14.840 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:37:15.998 | INFO     | agents.monitor:run:67 - 共读取到 11 条资产记录
+2026-04-17 01:37:15.999 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:37:16.114 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:42:16.122 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:42:16.127 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:42:17.385 | INFO     | agents.monitor:run:67 - 共读取到 11 条资产记录
+2026-04-17 01:42:17.387 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:42:17.577 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:47:17.588 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:47:17.592 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:47:18.672 | INFO     | agents.monitor:run:67 - 共读取到 11 条资产记录
+2026-04-17 01:47:18.672 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:47:18.794 | ERROR    | __main__:main:26 - 本轮执行异常：Extra data: line 1 column 5 (char 4)
+2026-04-17 01:49:32.474 | INFO     | __main__:main:12 - 🚀 IT运维自愈虚拟组织系统启动
+2026-04-17 01:49:32.474 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 01:49:32.474 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 01:49:33.672 | INFO     | agents.monitor:run:67 - 共读取到 11 条资产记录
+2026-04-17 01:49:33.673 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 01:49:34.786 | INFO     | agents.monitor:run:76 - 资产 asset-002 风险评分: 0.766
+2026-04-17 01:49:35.802 | INFO     | agents.monitor:attempt_self_healing:54 - [自愈] 尝试对资产 asset-002 执行自愈操作（CPU: 94.0%，内存: 30.0%）
+2026-04-17 01:49:35.802 | WARNING  | agents.monitor:attempt_self_healing:58 - [自愈] 资产 asset-002 自愈失败，需要人工介入
+2026-04-17 01:49:36.872 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjva 风险评分: 0.0
+2026-04-17 01:49:37.957 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjDP 风险评分: 0.0
+2026-04-17 01:49:39.062 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjMA 风险评分: 0.0
+2026-04-17 01:49:40.129 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjUS 风险评分: 0.0
+2026-04-17 01:49:41.338 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXk3v 风险评分: 0.0
+2026-04-17 01:49:42.563 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkaF 风险评分: 0.0
+2026-04-17 01:49:43.691 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkjh 风险评分: 0.0
+2026-04-17 01:49:44.765 | INFO     | agents.monitor:run:76 - 资产 recvgRzQyzhdPa 风险评分: 0.0
+2026-04-17 01:49:46.339 | INFO     | agents.monitor:run:76 - 资产 recvgRzTvNR4XI 风险评分: 0.0
+2026-04-17 01:49:47.429 | INFO     | agents.monitor:run:96 - 监控 Agent 完成，发现 1 条异常资产
+2026-04-17 01:49:47.429 | INFO     | agents.dispatcher:run:71 - ========== 派单 Agent 开始执行 ==========
+2026-04-17 01:49:48.186 | INFO     | agents.dispatcher:run:78 - 发现 1 条异常资产，开始创建工单
+2026-04-17 01:49:49.565 | INFO     | agents.dispatcher:create_ticket:63 - [派单] 工单已创建：TKT-20260417-5CA9，资产：asset-002，优先级：高
+2026-04-17 01:49:50.842 | INFO     | agents.dispatcher:run:87 - 派单 Agent 完成，共创建 1 条工单
+2026-04-17 01:49:50.843 | INFO     | agents.procurement:run:44 - ========== 采购 Agent 开始执行 ==========
+2026-04-17 01:49:51.528 | INFO     | agents.procurement:run:46 - 共读取到 10 条库存记录
+2026-04-17 01:49:51.529 | WARNING  | agents.procurement:run:56 - [采购] SSD 库存不足（当前：2.0，阈值：10.0），触发采购建议
+2026-04-17 01:49:52.628 | INFO     | agents.procurement:create_suggestion:41 - [采购] 已生成采购建议：SSD，建议采购量：8.0，供应商：SupplierA
+2026-04-17 01:49:52.629 | INFO     | agents.procurement:run:63 - [采购] RAM 库存充足（当前：50.0，阈值：20.0）
+2026-04-17 01:49:52.629 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 01:49:52.629 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 01:49:52.629 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 01:49:52.629 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 01:49:52.629 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 01:49:52.630 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 01:49:52.630 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 01:49:52.630 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 01:49:52.630 | INFO     | agents.procurement:run:65 - 采购 Agent 完成，共触发 1 条采购建议
+2026-04-17 01:49:52.630 | INFO     | __main__:main:24 - 本轮执行完成，等待 300 秒后进入下一轮
+
+2026-04-17 12:52:13.163 | INFO     | __main__:main:12 - 🚀 IT运维自愈虚拟组织系统启动
+2026-04-17 12:52:13.163 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 12:52:13.163 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 12:52:14.790 | INFO     | agents.monitor:run:67 - 共读取到 11 条资产记录
+2026-04-17 12:52:14.791 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.606
+2026-04-17 12:52:15.966 | INFO     | agents.monitor:run:76 - 资产 asset-002 风险评分: 0.766
+2026-04-17 12:52:17.108 | INFO     | agents.monitor:attempt_self_healing:54 - [自愈] 尝试对资产 asset-002 执行自愈操作（CPU: 94.0%，内存: 30.0%）
+2026-04-17 12:52:17.109 | WARNING  | agents.monitor:attempt_self_healing:58 - [自愈] 资产 asset-002 自愈失败，需要人工介入
+2026-04-17 12:52:18.216 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjva 风险评分: 0.0
+2026-04-17 12:52:19.422 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjDP 风险评分: 0.0
+2026-04-17 12:52:20.562 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjMA 风险评分: 0.0
+2026-04-17 12:52:21.729 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjUS 风险评分: 0.0
+2026-04-17 12:52:22.978 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXk3v 风险评分: 0.0
+2026-04-17 12:52:24.125 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkaF 风险评分: 0.0
+2026-04-17 12:52:25.323 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkjh 风险评分: 0.0
+2026-04-17 12:52:26.541 | INFO     | agents.monitor:run:76 - 资产 recvgRzQyzhdPa 风险评分: 0.0
+2026-04-17 12:52:27.648 | INFO     | agents.monitor:run:76 - 资产 recvgRzTvNR4XI 风险评分: 0.0
+2026-04-17 12:52:28.803 | INFO     | agents.monitor:run:96 - 监控 Agent 完成，发现 1 条异常资产
+2026-04-17 12:52:28.803 | INFO     | agents.dispatcher:run:108 - ========== 派单 Agent 开始执行 ==========
+2026-04-17 12:52:31.129 | INFO     | agents.dispatcher:run:115 - 发现 1 条异常资产，开始去重检查
+2026-04-17 12:52:32.384 | INFO     | agents.dispatcher:run:119 - 当前已有未处理工单的资产：{'asset-002'}
+2026-04-17 12:52:32.385 | INFO     | agents.dispatcher:run:126 - [派单] 资产 asset-002 已有未处理工单，跳过重复创建
+2026-04-17 12:52:32.385 | INFO     | agents.dispatcher:run:136 - 派单 Agent 完成：新建 0 条，跳过重复 1 条
+2026-04-17 12:52:32.386 | INFO     | agents.procurement:run:44 - ========== 采购 Agent 开始执行 ==========
+2026-04-17 12:52:33.044 | INFO     | agents.procurement:run:46 - 共读取到 10 条库存记录
+2026-04-17 12:52:33.045 | WARNING  | agents.procurement:run:56 - [采购] SSD 库存不足（当前：2.0，阈值：10.0），触发采购建议
+2026-04-17 12:52:34.305 | INFO     | agents.procurement:create_suggestion:41 - [采购] 已生成采购建议：SSD，建议采购量：8.0，供应商：SupplierA
+2026-04-17 12:52:34.306 | INFO     | agents.procurement:run:63 - [采购] RAM 库存充足（当前：50.0，阈值：20.0）
+2026-04-17 12:52:34.306 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:52:34.306 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:52:34.306 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:52:34.306 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:52:34.306 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:52:34.306 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:52:34.306 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:52:34.306 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:52:34.307 | INFO     | agents.procurement:run:65 - 采购 Agent 完成，共触发 1 条采购建议
+2026-04-17 12:52:34.307 | INFO     | __main__:main:24 - 本轮执行完成，等待 300 秒后进入下一轮
+
+2026-04-17 12:53:26.735 | INFO     | __main__:main:12 - 🚀 IT运维自愈虚拟组织系统启动
+2026-04-17 12:53:26.735 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 12:53:26.735 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 12:53:27.824 | INFO     | agents.monitor:run:67 - 共读取到 11 条资产记录
+2026-04-17 12:53:27.824 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.61
+2026-04-17 12:53:29.095 | INFO     | agents.monitor:run:76 - 资产 asset-002 风险评分: 0.766
+2026-04-17 12:53:30.306 | INFO     | agents.monitor:attempt_self_healing:54 - [自愈] 尝试对资产 asset-002 执行自愈操作（CPU: 94.0%，内存: 30.0%）
+2026-04-17 12:53:30.306 | WARNING  | agents.monitor:attempt_self_healing:58 - [自愈] 资产 asset-002 自愈失败，需要人工介入
+2026-04-17 12:53:31.138 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjva 风险评分: 0.0
+2026-04-17 12:53:32.355 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjDP 风险评分: 0.0
+2026-04-17 12:53:33.508 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjMA 风险评分: 0.0
+2026-04-17 12:53:34.727 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjUS 风险评分: 0.0
+2026-04-17 12:53:35.943 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXk3v 风险评分: 0.0
+2026-04-17 12:53:37.342 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkaF 风险评分: 0.0
+2026-04-17 12:53:38.520 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkjh 风险评分: 0.0
+2026-04-17 12:53:39.640 | INFO     | agents.monitor:run:76 - 资产 recvgRzQyzhdPa 风险评分: 0.0
+2026-04-17 12:53:40.913 | INFO     | agents.monitor:run:76 - 资产 recvgRzTvNR4XI 风险评分: 0.0
+2026-04-17 12:53:42.097 | INFO     | agents.monitor:run:96 - 监控 Agent 完成，发现 1 条异常资产
+2026-04-17 12:53:42.098 | INFO     | agents.dispatcher:run:108 - ========== 派单 Agent 开始执行 ==========
+2026-04-17 12:53:42.984 | INFO     | agents.dispatcher:run:115 - 发现 1 条异常资产，开始去重检查
+2026-04-17 12:53:43.901 | INFO     | agents.dispatcher:run:119 - 当前已有未处理工单的资产：{'asset-002'}
+2026-04-17 12:53:43.902 | INFO     | agents.dispatcher:run:126 - [派单] 资产 asset-002 已有未处理工单，跳过重复创建
+2026-04-17 12:53:43.903 | INFO     | agents.dispatcher:run:136 - 派单 Agent 完成：新建 0 条，跳过重复 1 条
+2026-04-17 12:53:43.903 | INFO     | agents.procurement:run:44 - ========== 采购 Agent 开始执行 ==========
+2026-04-17 12:53:44.529 | INFO     | agents.procurement:run:46 - 共读取到 10 条库存记录
+2026-04-17 12:53:44.529 | WARNING  | agents.procurement:run:56 - [采购] SSD 库存不足（当前：2.0，阈值：10.0），触发采购建议
+2026-04-17 12:53:45.901 | INFO     | agents.procurement:create_suggestion:41 - [采购] 已生成采购建议：SSD，建议采购量：8.0，供应商：SupplierA
+2026-04-17 12:53:45.902 | INFO     | agents.procurement:run:63 - [采购] RAM 库存充足（当前：50.0，阈值：20.0）
+2026-04-17 12:53:45.902 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:53:45.902 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:53:45.903 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:53:45.903 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:53:45.903 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:53:45.903 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:53:45.903 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:53:45.903 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:53:45.904 | INFO     | agents.procurement:run:65 - 采购 Agent 完成，共触发 1 条采购建议
+2026-04-17 12:53:45.904 | INFO     | __main__:main:24 - 本轮执行完成，等待 300 秒后进入下一轮
+
+2026-04-17 12:54:37.734 | INFO     | __main__:main:12 - 🚀 IT运维自愈虚拟组织系统启动
+2026-04-17 12:54:37.734 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 12:54:37.734 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 12:54:38.687 | INFO     | agents.monitor:run:67 - 共读取到 11 条资产记录
+2026-04-17 12:54:38.687 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.61
+2026-04-17 12:54:39.884 | INFO     | agents.monitor:run:76 - 资产 asset-002 风险评分: 0.786
+2026-04-17 12:54:41.312 | INFO     | agents.monitor:attempt_self_healing:54 - [自愈] 尝试对资产 asset-002 执行自愈操作（CPU: 99.0%，内存: 30.0%）
+2026-04-17 12:54:41.313 | WARNING  | agents.monitor:attempt_self_healing:58 - [自愈] 资产 asset-002 自愈失败，需要人工介入
+2026-04-17 12:54:41.965 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjva 风险评分: 0.0
+2026-04-17 12:54:43.056 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjDP 风险评分: 0.0
+2026-04-17 12:54:44.143 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjMA 风险评分: 0.0
+2026-04-17 12:54:45.278 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjUS 风险评分: 0.0
+2026-04-17 12:54:46.605 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXk3v 风险评分: 0.0
+2026-04-17 12:54:47.750 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkaF 风险评分: 0.0
+2026-04-17 12:54:49.056 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkjh 风险评分: 0.0
+2026-04-17 12:54:50.318 | INFO     | agents.monitor:run:76 - 资产 recvgRzQyzhdPa 风险评分: 0.0
+2026-04-17 12:54:51.468 | INFO     | agents.monitor:run:76 - 资产 recvgRzTvNR4XI 风险评分: 0.0
+2026-04-17 12:54:52.716 | INFO     | agents.monitor:run:96 - 监控 Agent 完成，发现 1 条异常资产
+2026-04-17 12:54:52.717 | INFO     | agents.dispatcher:run:108 - ========== 派单 Agent 开始执行 ==========
+2026-04-17 12:54:53.769 | INFO     | agents.dispatcher:run:115 - 发现 1 条异常资产，开始去重检查
+2026-04-17 12:54:54.519 | INFO     | agents.dispatcher:run:119 - 当前已有未处理工单的资产：{'asset-002'}
+2026-04-17 12:54:54.519 | INFO     | agents.dispatcher:run:126 - [派单] 资产 asset-002 已有未处理工单，跳过重复创建
+2026-04-17 12:54:54.520 | INFO     | agents.dispatcher:run:136 - 派单 Agent 完成：新建 0 条，跳过重复 1 条
+2026-04-17 12:54:54.520 | INFO     | agents.procurement:run:44 - ========== 采购 Agent 开始执行 ==========
+2026-04-17 12:54:55.093 | INFO     | agents.procurement:run:46 - 共读取到 10 条库存记录
+2026-04-17 12:54:55.095 | WARNING  | agents.procurement:run:56 - [采购] SSD 库存不足（当前：2.0，阈值：10.0），触发采购建议
+2026-04-17 12:54:56.323 | INFO     | agents.procurement:create_suggestion:41 - [采购] 已生成采购建议：SSD，建议采购量：8.0，供应商：SupplierA
+2026-04-17 12:54:56.324 | INFO     | agents.procurement:run:63 - [采购] RAM 库存充足（当前：50.0，阈值：20.0）
+2026-04-17 12:54:56.324 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:54:56.324 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:54:56.324 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:54:56.324 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:54:56.324 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:54:56.324 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:54:56.325 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:54:56.325 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:54:56.325 | INFO     | agents.procurement:run:65 - 采购 Agent 完成，共触发 1 条采购建议
+2026-04-17 12:54:56.325 | INFO     | __main__:main:24 - 本轮执行完成，等待 300 秒后进入下一轮
+
+2026-04-17 12:56:13.221 | INFO     | __main__:main:12 - 🚀 IT运维自愈虚拟组织系统启动
+2026-04-17 12:56:13.221 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 12:56:13.221 | INFO     | agents.monitor:run:65 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 12:56:14.497 | INFO     | agents.monitor:run:67 - 共读取到 11 条资产记录
+2026-04-17 12:56:14.498 | INFO     | agents.monitor:run:76 - 资产 asset-001 风险评分: 0.61
+2026-04-17 12:56:15.708 | INFO     | agents.monitor:run:76 - 资产 asset-002 风险评分: 0.786
+2026-04-17 12:56:16.928 | INFO     | agents.monitor:attempt_self_healing:54 - [自愈] 尝试对资产 asset-002 执行自愈操作（CPU: 99.0%，内存: 30.0%）
+2026-04-17 12:56:16.929 | WARNING  | agents.monitor:attempt_self_healing:58 - [自愈] 资产 asset-002 自愈失败，需要人工介入
+2026-04-17 12:56:17.626 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjva 风险评分: 0.0
+2026-04-17 12:56:18.775 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjDP 风险评分: 0.0
+2026-04-17 12:56:19.976 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjMA 风险评分: 0.0
+2026-04-17 12:56:21.158 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXjUS 风险评分: 0.0
+2026-04-17 12:56:22.242 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXk3v 风险评分: 0.0
+2026-04-17 12:56:23.430 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkaF 风险评分: 0.0
+2026-04-17 12:56:24.613 | INFO     | agents.monitor:run:76 - 资产 rec27dgCpCXkjh 风险评分: 0.0
+2026-04-17 12:56:25.789 | INFO     | agents.monitor:run:76 - 资产 recvgRzQyzhdPa 风险评分: 0.0
+2026-04-17 12:56:27.019 | INFO     | agents.monitor:run:76 - 资产 recvgRzTvNR4XI 风险评分: 0.0
+2026-04-17 12:56:28.179 | INFO     | agents.monitor:run:96 - 监控 Agent 完成，发现 1 条异常资产
+2026-04-17 12:56:28.179 | INFO     | agents.dispatcher:run:108 - ========== 派单 Agent 开始执行 ==========
+2026-04-17 12:56:28.953 | INFO     | agents.dispatcher:run:115 - 发现 1 条异常资产，开始去重检查
+2026-04-17 12:56:29.855 | INFO     | agents.dispatcher:run:119 - 当前已有未处理工单的资产：无
+2026-04-17 12:56:32.002 | INFO     | agents.dispatcher:create_ticket:100 - [派单] 工单已创建：IT-20260417-002-001，资产：asset-002，优先级：高
+2026-04-17 12:56:33.262 | INFO     | agents.dispatcher:run:136 - 派单 Agent 完成：新建 1 条，跳过重复 0 条
+2026-04-17 12:56:33.263 | INFO     | agents.procurement:run:44 - ========== 采购 Agent 开始执行 ==========
+2026-04-17 12:56:34.029 | INFO     | agents.procurement:run:46 - 共读取到 10 条库存记录
+2026-04-17 12:56:34.030 | WARNING  | agents.procurement:run:56 - [采购] SSD 库存不足（当前：2.0，阈值：10.0），触发采购建议
+2026-04-17 12:56:35.253 | INFO     | agents.procurement:create_suggestion:41 - [采购] 已生成采购建议：SSD，建议采购量：8.0，供应商：SupplierA
+2026-04-17 12:56:35.253 | INFO     | agents.procurement:run:63 - [采购] RAM 库存充足（当前：50.0，阈值：20.0）
+2026-04-17 12:56:35.253 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:56:35.254 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:56:35.254 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:56:35.254 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:56:35.254 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:56:35.254 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:56:35.254 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:56:35.254 | INFO     | agents.procurement:run:63 - [采购] 未知 库存充足（当前：0.0，阈值：0.0）
+2026-04-17 12:56:35.254 | INFO     | agents.procurement:run:65 - 采购 Agent 完成，共触发 1 条采购建议
+2026-04-17 12:56:35.254 | INFO     | __main__:main:24 - 本轮执行完成，等待 300 秒后进入下一轮
+
+2026-04-17 14:20:54.319 | INFO     | __main__:main:12 - 🚀 IT运维自愈虚拟组织系统启动
+2026-04-17 14:20:54.320 | INFO     | __main__:main:20 - ========== 新一轮执行开始 ==========
+2026-04-17 14:20:54.320 | INFO     | agents.monitor:run:69 - ========== 监控 Agent 开始执行 ==========
+2026-04-17 14:20:56.179 | INFO     | agents.monitor:run:71 - 共读取到 2 条资产记录
+2026-04-17 14:20:56.179 | INFO     | agents.monitor:run:80 - 资产 asset-001 风险评分: 0.61
+2026-04-17 14:20:57.763 | INFO     | agents.monitor:run:80 - 资产 asset-002 风险评分: 0.786
+2026-04-17 14:20:59.213 | WARNING  | agents.monitor:attempt_self_healing:59 - [自愈] 资产 asset-002 第三级：尝试重启设备，CPU 99.0% / 内存 30.0%，自愈失败，需人工介入
+2026-04-17 14:21:00.182 | INFO     | services.llm_client:analyze_asset_anomaly:62 - [LLM-监控] asset-002 摘要：资产asset-002 CPU使用率高，内存使用正常，综合风险中等。
+2026-04-17 14:21:02.083 | INFO     | agents.monitor:run:102 - [监控] asset-002 异常摘要：资产asset-002 CPU使用率高，内存使用正常，综合风险中等。
+2026-04-17 14:21:02.084 | INFO     | agents.monitor:run:105 - 监控 Agent 完成，发现 1 条异常资产
+2026-04-17 14:21:02.084 | INFO     | agents.dispatcher:run:95 - ========== 派单 Agent 开始执行 ==========
+2026-04-17 14:21:03.782 | INFO     | agents.dispatcher:run:102 - 发现 1 条异常资产，开始去重检查
+2026-04-17 14:21:06.014 | INFO     | agents.dispatcher:run:105 - 当前已有未处理工单的资产：无
+2026-04-17 14:21:08.447 | INFO     | services.llm_client:generate_ticket_description:90 - [LLM-派单] asset-002 工单描述生成完成
+2026-04-17 14:21:10.243 | INFO     | agents.dispatcher:create_ticket:87 - [派单] 工单已创建：IT-20260417-002-001，资产：asset-002，优先级：高
+2026-04-17 14:21:11.846 | INFO     | agents.dispatcher:run:122 - 派单 Agent 完成：新建 1 条，跳过重复 0 条
+2026-04-17 14:21:11.847 | INFO     | agents.procurement:run:40 - ========== 采购 Agent 开始执行 ==========
+2026-04-17 14:21:12.913 | INFO     | agents.procurement:run:42 - 共读取到 2 条库存记录
+2026-04-17 14:21:12.913 | WARNING  | agents.procurement:run:52 - [采购] SSD 库存不足（当前：2.0，阈值：10.0），触发采购建议
+2026-04-17 14:21:14.307 | INFO     | services.llm_client:generate_procurement_advice:118 - [LLM-采购] SSD 采购建议生成完成
+2026-04-17 14:21:15.835 | INFO     | agents.procurement:create_suggestion:37 - [采购] 已生成采购建议：SSD，建议采购量：8.0，供应商：SupplierA
+2026-04-17 14:21:15.835 | INFO     | agents.procurement:run:59 - [采购] RAM 库存充足（当前：50.0，阈值：20.0）
+2026-04-17 14:21:15.836 | INFO     | agents.procurement:run:61 - 采购 Agent 完成，共触发 1 条采购建议
+2026-04-17 14:21:15.836 | INFO     | __main__:main:24 - 本轮执行完成，等待 300 秒后进入下一轮
+
