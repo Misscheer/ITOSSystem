@@ -1,0 +1,8 @@
+# Required Python packages for the project
+
+feishu-sdk
+requests
+pandas
+numpy
+python-dotenv
+loguru
